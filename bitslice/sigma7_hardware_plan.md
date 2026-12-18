@@ -428,6 +428,7 @@ path near 100 ns if more speed is ever wanted.
 | B as two '194s, not a '299 | Separate outputs, so B's lights always show B |
 | Memory side of C (MDR, RR M copy, C shadow) on the address board | About 90 backplane signals per slice instead of 110 |
 | PCIe x16 card edge, our own pinout | 164 contacts, cheap sockets, standard 1.6 mm cards |
+| ENIG finish with a beveled card edge, no hard gold fingers | Cards are inserted a few dozen times at most; ENIG keeps the edge pads flat and free of tarnish |
 
 ## Open questions
 
